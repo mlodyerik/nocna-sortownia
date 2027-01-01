@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1f1450" />
+    <title>Nocna sortownia</title>
+    <style>html,body{overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;background:#1f1450;height:100%;margin:0;overflow:hidden}#game{justify-content:center;align-items:center;display:flex;position:fixed;top:0;bottom:0;left:0;right:0}#insets{visibility:hidden;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);position:fixed}canvas{display:block}#licenses{z-index:5;color:#2a1758;padding:max(12px, env(safe-area-inset-top)) 12px max(12px, env(safe-area-inset-bottom));background:radial-gradient(circle at 50% 30%,#6a48e0,#2a1b6b 75%);flex-direction:column;display:flex;position:fixed;top:0;bottom:0;left:0;right:0}#licenses pre{touch-action:pan-y;white-space:pre-wrap;overflow-wrap:anywhere;background:linear-gradient(#fff,#efe7ff);border:6px solid #7a52e8;border-radius:20px;flex:1;margin:0 0 14px;padding:10px 12px;font:13px/1.45 sans-serif;overflow:auto;box-shadow:0 0 0 3px #1d0f45}#licenses button{color:#fff;text-shadow:0 2px #1d0f45;background:linear-gradient(#ffa63f,#f5305f);border:3px solid #1d0f45;border-radius:16px;height:52px;margin:0 4px 8px;font:900 21px Grandstander,sans-serif;box-shadow:inset 0 2px #fff8,0 5px #a3104c,0 5px 0 3px #1d0f45}#splash,#curtain{z-index:4;text-align:center;color:#fffaf0;opacity:0;visibility:hidden;background:radial-gradient(circle at 50% 42%,#6a48e0,#2a1b6b 70%);flex-direction:column;justify-content:center;align-items:center;transition:opacity .19s,visibility 0s .19s;display:flex;position:fixed;top:0;bottom:0;left:0;right:0}#splash.on,#curtain.on{opacity:1;visibility:visible;transition:opacity .17s}#splash-cat{transform-origin:50% 90%;width:184px;height:148px;animation:1.5s ease-in-out infinite alternate nod}#track{background:#241357;border-radius:9px;width:200px;height:20px;margin-top:30px;overflow:hidden;box-shadow:0 0 0 3px #1d0f45,0 0 0 6px #b296ff,0 0 0 9px #1d0f45}#bar{background:linear-gradient(#fff07a,#ffa51f);border-radius:9px 4px 4px 9px;width:60%;height:100%;transition:width .22s;animation:1.2s ease-out load}#curtain-title{color:#ffd23f;paint-order:stroke fill;-webkit-text-stroke:9px #1d0f45;padding:0 24px;font:900 42px/1.1 Grandstander,sans-serif}#curtain-cat{width:208px;height:148px;margin:12px 0 -14px;animation:.27s ease-in-out infinite alternate hop}#curtain-belt{background:repeating-linear-gradient(90deg,#5b43ad 0 6px,#2f1d72 6px 26px);border:4px solid #b296ff;border-radius:9px;width:min(260px,76vw);height:20px;animation:.4s linear infinite roll;box-shadow:0 0 0 3px #1d0f45,0 6px 0 3px #1d0f45}#curtain-tip{max-width:290px;min-height:48px;margin:26px 24px 0;font:700 18px/1.3 Grandstander,sans-serif}@media (min-width:540px) and (min-height:800px){#splash,#curtain{zoom:1.6}}#curtain.sit #curtain-cat{transform-origin:50% 90%;animation:1.1s ease-in-out infinite alternate nod}#curtain.sit #curtain-belt,#curtain.still *{animation:none}@keyframes nod{0%{transform:rotate(-4deg)}to{transform:rotate(4deg)translateY(-5px)}}@keyframes load{0%{width:4%}}@keyframes hop{0%{transform:translateY(1px)}to{transform:translateY(-5px)rotate(-2deg)}}@keyframes roll{to{background-position:26px 0}}#rotate{z-index:10;background:radial-gradient(circle,#6a48e0,#2a1b6b 75%);justify-content:center;align-items:center;gap:8vw;display:none;position:fixed;top:0;bottom:0;left:0;right:0}@media (orientation:landscape) and (max-height:479px) and (hover:none) and (pointer:coarse){#rotate{display:flex}}#rotate img{aspect-ratio:184/148;width:min(276px,40vw);height:auto}#rotate i{box-sizing:border-box;background:linear-gradient(#ff7c9c,#d8246a);border:6px solid #fffaf0;border-radius:16px;width:16vh;height:30vh;margin:0 4vh;animation:2.4s ease-in-out infinite turn;position:relative;box-shadow:0 0 0 4px #1d0f45,inset 0 0 0 4px #1d0f45}#rotate i:after{content:"";background:#fffaf0;border-radius:2px;height:4px;position:absolute;bottom:8px;left:30%;right:30%}@keyframes turn{0%,20%{transform:rotate(-90deg)}60%,to{transform:rotate(0)}}.calm #rotate i{animation:none}@media (prefers-reduced-motion:reduce){#rotate i{animation:none}}</style>
+    <script type="module" crossorigin src="./assets/index-BhGlGMhr.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-hZHPKCG0.css">
+  <meta name="robots" content="noindex" />
+    <meta name="description" content="Spokojna gra logiczna: kot, paczki i nocne miasteczko." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nocna sortownia" />
+    <meta property="og:description" content="Spokojna gra logiczna: kot, paczki i nocne miasteczko." />
+    <meta property="og:image" content="https://mlodyerik.github.io/nocna-sortownia/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Sortownia" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+  </head>
+  <body>
+    <div id="insets"></div>
+    <div id="game"></div>
+    <div id="splash" class="on">
+      <img id="splash-cat" src="./splash-cat.webp" width="184" height="148" alt="" />
+      <div id="track"><div id="bar"></div></div>
+    </div>
+    <div id="curtain"><div id="curtain-title"></div><canvas id="curtain-cat" width="312" height="222"></canvas><div id="curtain-belt"></div><div id="curtain-tip"></div></div>
+    <div id="rotate" aria-hidden="true"><img src="./splash-cat.webp" width="184" height="148" alt="" /><i></i></div>
+  </body>
+</html>
